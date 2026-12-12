@@ -18,6 +18,7 @@ ___
 | :--- | :--- | :--- | 
 | **1** | **Professional Plotting** | Learn to create polished, journal-quality figures, including better styling, using $\LaTeX$, making plots CVD-friendly, using astronomy plot convetions, and outputting clean images. | 
 | **1-I** | **Professional Plotting - Addendum I** | Create a custom `.mplstyle` stylesheet and host it on GitHub for multi-project, multi-environment styling. |
+| **1-II** | **Professional Plotting - Addendum II** | Best practices and common pitfalls in plotting, preserving your scientific messages, and the risks of overplotting. |
 | **2** | **Documenting Code** | How to properly document code files, functions, use `help` to fetch documentation, and ways to make your life easier when documenting code. | 
 | **2-I** | **Documenting Code - Addendum I** | Learn about type hinting in Python and why you would want to use it. | 
 
