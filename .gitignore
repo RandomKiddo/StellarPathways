@@ -2,9 +2,9 @@
 *.DS_Store
 
 # Exoplanet Light Curve Project
-*/biases/
-*/darks/
-*/flats/
-*/calibrated/
-*/uncalibrated/
+**/biases/
+**/darks/
+**/flats/
+**/calibrated/
+**/uncalibrated/
 *.drawio
