@@ -1,6 +1,9 @@
 # MacOS
 *.DS_Store
 
+# Jupyter Notebook
+**/.ipynb_checkpoints/
+
 # Exoplanet Light Curve Project
 **/biases/
 **/darks/
