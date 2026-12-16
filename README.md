@@ -28,7 +28,8 @@ ___
 | **1-III** | **Professional Plotting - Addendum III** | Designing you signature style and why you would want to do that in the first place. |
 | **2** | **Documenting Code** | How to properly document code files, functions, use `help` to fetch documentation, and ways to make your life easier when documenting code. | 
 | **2-I** | **Documenting Code - Addendum I** | Learn about type hinting in Python and why you would want to use it. | 
-
+| **3-I** | **Exoplanet Transit Project - Part 1 (Calibration)** | Learn about biases, darks, and flats, and how to calibrate science images before doing any science. | 
+| **3-II** | **Exoplanet Transit Project - Part 2 (Extraction)** | Use aperture photometry and learn how to extract a simple exoplanet transit light curve. | 
 
 ___
 
