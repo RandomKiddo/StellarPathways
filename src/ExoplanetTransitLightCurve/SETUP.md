@@ -14,6 +14,8 @@ It is not helpful to clone the repo in most cases, because you'll be getting a l
 
 Put these into some folder where they'll be safe. You'll be putting the data in there too.
 
+You might want to download the images in the `img` directory too, and put them in a folder called `img`, because the notebooks might use these (otherwise they'll be blank).
+
 ## 3. Getting the Data
 
 Make sure your data is stored in the same directory as wherever your project `.ipynb` notebook is located. 
@@ -44,6 +46,7 @@ project_folder/
 ├─ uncalibrated/
 ├─ Calibration.ipynb
 ├─ Light_Curve_Extraction.ipynb
+├─ img/
 ```
 (all inside `project_folder`).
 
