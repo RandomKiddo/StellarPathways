@@ -2,8 +2,6 @@
 <img src="../../logo.png" alt="Stellar pathways logo from logo.png" width="50%"/>
 </div>
 
-<br />
-
 # Setup for the Light Curve Extraction Project
 
 ## 1. What is this Project?
