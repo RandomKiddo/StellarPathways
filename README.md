@@ -1,5 +1,8 @@
 # Stellar Pathways
 
+![Stellar pathways logo in logo.png](./logo.png)
+<sub>Made by hand with free-to-use objects in Canva, not with an LLM. :)</sub>
+
 Stellar Pathways is an astronomy-oriented repository aimed at tackling *tacit knowledge*. Tacit knowledge is knowledge that is extremely hard to articulate, and thus is learned through personal experience rather than formal education. 
 
 This issue of tacit knowledge is extremely prevalent in physics and astronomy as a whole, and this repository seeks to tackle this issue head-on. There are so many tools students learn but are never formally taught in physics/astronomy, which is understandable because it becomes challenging to incorporate all of these into a curriculum, and if the students don't have any sort of advisor to guide them, they have to learn it themselves. Thus, we aim to provide the tools required for students in a singular, easy-to-follow location, so they can have a place to access tangible resources to learning these skills. This includes/will include making professional CVD-friendly plots, model fitting, using Linux and the command line, documenting code, Git/GitHub usage, MPI/HPC tools, $\LaTeX$, and more!
