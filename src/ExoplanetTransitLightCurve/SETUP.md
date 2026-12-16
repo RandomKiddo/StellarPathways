@@ -8,6 +8,10 @@
 
 ## 1. What is this Project?
 
+This project, you will take uncalibrated science images of optical photometry (optical wavelength light images) of WASP-12 taken using a CCD camera. You'll learn how to do calibrations on these science images (biases, darks, and flats) and what each calibration represents physically. You will see the impacts these corrections have on your science images.
+
+Then, you will identify WASP-12 and reference stars and perform *aperture photometry* in order to extract relative fluxes with `DAOStarFinder` detecting stars on your images. From that, you should be able to extract a light curve to see the transit of the Hot Jupiter WASP-12b in front of its host star WASP-12! 
+
 ## 2. Getting the Project Files
 
 It is not helpful to clone the repo in most cases, because you'll be getting a lot more than you need. Instead, just navigate to the `Calibration.ipynb` notebook [here](https://github.com/RandomKiddo/StellarPathways/blob/master/src/ExoplanetTransitLightCurve/Calibration.ipynb) and click the download icon in the top right (near where it says "Raw"). Do the same for the `Light_Curve_Extraction.ipynb` file [here](https://github.com/RandomKiddo/StellarPathways/blob/master/src/ExoplanetTransitLightCurve/Light_Curve_Extraction.ipynb). 
