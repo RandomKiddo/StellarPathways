@@ -1,6 +1,6 @@
 # Stellar Pathways
 
-<div style="text-align: center;">
+<div align="center">
 <img src="./logo.png" alt="Stellar pathways logo from logo.png" width="50%"/>
 
 <sub>Made by hand with free-to-use objects in Canva, not with an LLM. :)</sub>
