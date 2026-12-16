@@ -1,7 +1,10 @@
 # Stellar Pathways
 
-![Stellar pathways logo in logo.png](./logo.png)
+<div style="text-align: center;">
+<img src="./logo.png" alt="Stellar pathways logo from logo.png" width="50%"/>
+
 <sub>Made by hand with free-to-use objects in Canva, not with an LLM. :)</sub>
+</div>
 
 Stellar Pathways is an astronomy-oriented repository aimed at tackling *tacit knowledge*. Tacit knowledge is knowledge that is extremely hard to articulate, and thus is learned through personal experience rather than formal education. 
 
